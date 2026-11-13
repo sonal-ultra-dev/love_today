@@ -2,6 +2,7 @@ export default function Button({
   children,
   variant = "primary",
   className = "",
+  href,
   ...props
 }) {
   const base =
@@ -24,11 +25,18 @@ export default function Button({
       "bg-transparent text-white hover:bg-white/10",
   };
 
+  const classes = `${base} ${variants[variant]} ${className}`;
+
+  if (href) {
+    return (
+      <a href={href} className={classes} {...props}>
+        {children}
+      </a>
+    );
+  }
+
   return (
-    <button
-      className={`${base} ${variants[variant]} ${className}`}
-      {...props}
-    >
+    <button className={classes} {...props}>
       {children}
     </button>
   );

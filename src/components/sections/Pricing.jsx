@@ -15,12 +15,11 @@ const PLANS = [
     features: [
       { label: "Likes", value: "15 / day" },
       { label: "See who likes", value: "No" },
-      { label: "Priority likes", value: "No" },
-      { label: "Rewinds", value: "No" },
+      { label: "Rewind", value: "No" },
       { label: "Boost", value: "1 per month" },
       { label: "Super likes", value: "2 per month" },
       { label: "Comment", value: "No" },
-      { label: "Passport", value: "No" },
+      
     ],
   },
   {
@@ -35,12 +34,11 @@ const PLANS = [
     features: [
       { label: "Likes", value: "Unlimited" },
       { label: "See who likes", value: "Yes" },
-      { label: "Priority likes", value: "No" },
-      { label: "Rewinds", value: "Yes" },
+      { label: "Rewind", value: "Yes" },
       { label: "Boost", value: "3 per month" },
       { label: "Super likes", value: "5 per month" },
       { label: "Comment", value: "No" },
-      { label: "Passport", value: "Yes" },
+      
     ],
   },
   {
@@ -56,12 +54,11 @@ const PLANS = [
     features: [
       { label: "Likes", value: "Unlimited" },
       { label: "See who likes", value: "Yes" },
-      { label: "Priority likes", value: "Yes" },
-      { label: "Rewinds", value: "Yes" },
+      { label: "Rewind", value: "Yes" },
       { label: "Boost", value: "5 per month" },
       { label: "Super likes", value: "10 per month" },
       { label: "Comment", value: "7 per month" },
-      { label: "Passport", value: "Yes" },
+      
     ],
   },
 ];

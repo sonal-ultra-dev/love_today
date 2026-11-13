@@ -182,7 +182,7 @@ export default function ContactModal({ open, onClose }) {
               <p className="font-body text-sm text-red-600">{error}</p>
             )}
             <Button type="submit" variant="primary" disabled={loading}>
-              {loading ? "Sending..." : "Send message"}
+              {loading ? "Sending..." : "Submit"}
             </Button>
           </form>
         )}

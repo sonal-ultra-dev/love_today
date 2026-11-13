@@ -114,7 +114,7 @@ export const LEGAL_CONTENT = {
 
   privacy: {
     label: "Privacy Policy",
-    updated: "Last updated: July 17, 2026",
+    updated: "Last updated: November 13, 2026",
     intro:
       "Data Controller: Brift Technologies Private Limited. This policy complies with the IT Act, 2000, SPDI Rules, 2011, and the Digital Personal Data Protection Act, 2023 (DPDPA).",
     sections: [
@@ -169,6 +169,10 @@ export const LEGAL_CONTENT = {
       {
         title: "4A. The 1:1 Club and Your Data",
         body: "If you join the 1:1 Club, we use your gender and approximate location (city/region) to manage membership and support our aim of a balanced community in your area. This processing is based on your consent at sign-up and our legitimate interest in operating the Platform safely and fairly. We do not publish individual gender statistics publicly, and we do not guarantee any specific gender ratio in any region.",
+      },
+      {
+        title: "4B. Automated Facial-Attribute Assessment",
+        body: `Love Today uses Amazon Rekognition’s DetectFaces service to analyse the selfie or camera-captured image you submit during registration. Your image is sent to Amazon Web Services (AWS) for this processing. The service generates a binary facial-appearance prediction (“Male” or “Female”) and an associated confidence score. This prediction is based on appearance in the submitted image and does not establish your gender identity.\n\nWe compare this prediction with the gender you selected during registration. Our automated check passes only when the prediction matches your selection and the gender-prediction confidence score is at least 80%.\n\nAutomated predictions may be inaccurate. A mismatch does not establish that you provided false information, and the confidence score does not constitute proof of your gender identity.\n\nIf your profile does not pass the automated check, it will be referred to our team for manual review. Our team will review the images you uploaded and the gender selected during registration before deciding whether to approve or reject your profile. We aim to complete this review within 24–48 hours of referral.\n\nIf you believe the review outcome is incorrect or wish to request reconsideration, please contact ${COMPANY.email} with details of the issue.`,
       },
       {
         title: "5. Sharing Your Information",

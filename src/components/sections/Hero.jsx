@@ -1,12 +1,9 @@
-import { useNavigate } from "react-router-dom";
 import Button from "../ui/Button.jsx";
 import heroBg from "../../assets/latika.png";
 import heroBack from "../../assets/test123.jpg";
 // import heroBg from "../../assets/background2.png";
 
 export default function Hero() {
-  const navigate = useNavigate();
-
   return (
     <section
   id="top"
@@ -54,9 +51,9 @@ export default function Hero() {
   <Button
     variant="primary"
     className="contact-btn-pulse"
-    onClick={() => navigate("/pre-registration")}
+    href="https://play.google.com/store/apps/details?id=com.love.today&pcampaignid=web_share"
   >
-    Pre-Registration
+    Download Now
   </Button>
 </div>
       </div>

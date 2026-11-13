@@ -26,11 +26,11 @@ const TESTIMONIALS = [
     name: "Sana & Dev",
   },
   {
-    date: "Matched 1 weeks ago",
+    date: "Matched 1 week ago",
     rotate: "-1deg",
     text: (
       <>
-        We moved in together in March. Still keep the screenshot of our first
+        We moved in together in October. Still keep the screenshot of our first
         message on my phone — "is that your dog or a small horse?"
       </>
     ),

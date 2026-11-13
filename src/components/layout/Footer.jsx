@@ -26,9 +26,9 @@ const FOOTER_COLUMNS = [
   {
     heading: "Follow",
     links: [
-      { label: "Instagram", href: "#" },
-      { label: "Facebook", href: "#" },
-      { label: "X / Twitter", href: "#" },
+      { label: "Instagram", href: "https://www.instagram.com/lovetodayapp?vrfl=MTR4N2E1dGtoMDBjOQ" },
+      { label: "Facebook", href: "https://www.facebook.com/lovetodayapp" },
+      { label: "YouTube", href: "https://youtube.com/@lovetodayapp?si=lYReaOcEUzLYRDX_" },
     ],
   },
 ];

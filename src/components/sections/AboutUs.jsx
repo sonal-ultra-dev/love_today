@@ -110,7 +110,7 @@ export default function AboutUs() {
                 We take authenticity and safety seriously. Every profile goes through
                 selfie-based verification and liveness detection, so you can focus on the
                 connection, not the noise. Whether you&apos;re browsing for free or
-                unlocking premium features like swipes, boosts, and priority visibility,
+                unlocking premium features like more swipes, more Boost and Comments.
                 Love Today is built to make dating today feel simple, safe, and
                 worthwhile.
               </p>
