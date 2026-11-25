@@ -243,8 +243,7 @@ export default function PricingSection({ embedded = false }) {
             </div>
             <h3 className="font-display text-xl mb-2">A dating pool that isn’t wildly one-sided.</h3>
             <p className="font-body text-sm text-ink/65 leading-relaxed">
-              We aim to keep a healthy gender balance in each region. The ratio can vary as
-signups and activity change in each region.
+              We aim to keep a healthy gender balance across the app. The ratio can vary as signups and activity change over time.
             </p>
           </div>
 

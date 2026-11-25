@@ -25,11 +25,7 @@ export default function OneToOneClub() {
 
           <div className="space-y-5">
             <p className="font-body text-base text-ink/65 leading-relaxed">
-              Our aim is to keep a healthy balance of genders in each region, and
-              we may refer to an approximate 1:1 gender ratio when describing our
-              service. Because signups and user activity change from time to time,
-              actual numbers depend on who joins, stays active, and uses the app
-              in that area, so the gender ratio can and will vary.
+              Our aim is to keep a healthy balance of genders across the platform, and we may refer to an approximate 1:1 gender ratio when describing our service. Because signups and user activity change from time to time, actual numbers depend on who joins, stays active, and uses the app, so the gender ratio can and will vary.
             </p>
 
             <div className="rounded-2xl bg-[#FFF2E9]/60 border border-[#F6761B]/15 p-5">
@@ -37,7 +33,7 @@ export default function OneToOneClub() {
                 By using the app, you understand that gender balance is an effort
                 and intention, not an exact or guaranteed figure. The 1:1 Club
                 joining fee is a one-time payment — the current fee is shown on
-                the Platform before you join.
+                the Platform before you join. The applicable fee may vary depending on your location.
               </p>
             </div>
           </div>

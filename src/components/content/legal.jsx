@@ -81,7 +81,15 @@ export const LEGAL_CONTENT = {
       },
       {
         title: "5A. The 1:1 Club",
-        body: `The 1:1 Club is a community membership feature through which Love Today aims to maintain a healthy gender balance in each region.\n\n5A.1 Purpose — We may refer to an approximate 1:1 gender ratio when describing our service. This reflects our intention to foster a balanced community, not a guaranteed outcome. Actual ratios depend on who joins, stays active, and uses the Platform in a given area, and will vary over time.\n\n5A.2 Joining Fee — Access to the 1:1 Club requires a one-time joining fee displayed on the Platform before you confirm payment. This fee is separate from premium subscription plans and in-app add-ons.\n\n5A.3 No Guarantee of Ratio — By joining or using the Platform, you acknowledge that gender balance is an effort and intention, not an exact or permanently maintained figure. We do not warrant any specific male-to-female ratio in any region.\n\n5A.4 Eligibility and Conduct — Membership may be subject to regional availability and platform-integrity criteria. We may suspend or revoke 1:1 Club access if you violate these Terms or misuse the feature.`,
+        body: `The 1:1 Club is a community membership feature through which Love Today aims to maintain a healthy gender balance across the Platform.
+
+5A.1 Purpose — We may refer to an approximate 1:1 gender ratio when describing our service. This reflects our intention to foster a balanced community, not a guaranteed outcome. Actual ratios depend on who joins, stays active, and uses the Platform, and will vary over time.
+
+5A.2 Joining Fee — Access to the 1:1 Club requires a one-time joining fee displayed on the Platform before you confirm payment. This fee is separate from premium subscription plans and in-app add-ons.
+
+5A.3 No Guarantee of Ratio — By joining or using the Platform, you acknowledge that gender balance is an effort and intention, not an exact or permanently maintained figure. We do not warrant any specific male-to-female ratio on the Platform at any time.
+
+5A.4 Eligibility and Conduct — Membership may be subject to eligibility and platform-integrity criteria. We may suspend or revoke 1:1 Club access if you violate these Terms or misuse the feature.`,
       },
       {
         title: "6. Intellectual Property",
@@ -159,7 +167,7 @@ export const LEGAL_CONTENT = {
           "Improving the Platform through analytics and research",
           "Marketing communications (with consent and easy opt-out)",
           
-          "Managing 1:1 Club membership and monitoring regional community balance (using gender and location data in aggregated or operational form — not to guarantee any specific ratio)",
+          "Managing 1:1 Club membership and monitoring community balance (using gender and location data in aggregated or operational form — not to guarantee any specific ratio)",
         ],
       },
       {
@@ -168,7 +176,7 @@ export const LEGAL_CONTENT = {
       },
       {
         title: "4A. The 1:1 Club and Your Data",
-        body: "If you join the 1:1 Club, we use your gender and approximate location (city/region) to manage membership and support our aim of a balanced community in your area. This processing is based on your consent at sign-up and our legitimate interest in operating the Platform safely and fairly. We do not publish individual gender statistics publicly, and we do not guarantee any specific gender ratio in any region.",
+        body: "If you join the 1:1 Club, we use your gender and approximate location to manage membership and support our aim of a balanced community across the Platform. This processing is based on your consent at sign-up and our legitimate interest in operating the Platform safely and fairly. We do not publish individual gender statistics publicly, and we do not guarantee any specific gender ratio on the Platform at any time.",
       },
       {
         title: "4B. Automated Facial-Attribute Assessment",
@@ -270,7 +278,7 @@ export const LEGAL_CONTENT = {
       },
       {
         title: "3.2B 1:1 Club Joining Fee",
-        body: "The one-time 1:1 Club joining fee is fully refundable only if enrollment fails due to a verified technical or billing error on our end. In all other circumstances — including deciding not to use the Platform after joining, or dissatisfaction with the gender balance in your region — the fee is non-refundable. ",
+        body: "The one-time 1:1 Club joining fee is fully refundable only if enrollment fails due to a verified technical or billing error on our end. In all other circumstances — including deciding not to use the Platform after joining, or dissatisfaction with the gender balance on the Platform — the fee is non-refundable."
       },
       {
         title: "3.3 Refund Processing Timelines",
@@ -315,7 +323,7 @@ export const LEGAL_CONTENT = {
       },
       {
         title: "2.5 1:1 Club — What We Deliver",
-        body: "1:1 Club membership grants access to our balanced-community feature for your registered region. We aim to maintain a healthy gender balance in each area, but actual ratios vary with signups and user activity. Membership does not include premium subscription features unless you separately purchase a Gold or Platinum plan.",
+        body: "1:1 Club membership grants access to our balanced-community feature on Love Today. We aim to maintain a healthy gender balance across the Platform, though actual ratios vary with signups and user activity. Membership does not include premium subscription features unless you separately purchase a Gold or Platinum plan.",
       },
       {
         title: "2.6 Delivery Confirmation",

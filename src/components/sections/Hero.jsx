@@ -1,6 +1,6 @@
 import Button from "../ui/Button.jsx";
-import heroBg from "../../assets/latika.png";
-import heroBack from "../../assets/test123.jpg";
+import heroBg from "../../assets/indian.webp";
+import heroBack from "../../assets/bg_hq.png";
 // import heroBg from "../../assets/background2.png";
 
 export default function Hero() {
@@ -39,8 +39,7 @@ export default function Hero() {
   <br />
   Finally, the odds are in your favour.
   <br />
-  With a balanced dating pool, you could have up to 5x more chances of finding
-  the right match.
+  With a balanced dating pool, you have a far better shot at finding the right match.
 </p>
         {/* <p className="mt-8 text-lg text-white/80 leading-8 max-w-xl">
           No endless swiping. No stale conversations.
@@ -67,13 +66,13 @@ export default function Hero() {
 
             <div className="flex justify-between items-center mb-4">
               <h2 className="text-3xl font-display text-[#1F1B2E]">
-                Hello there!
+                Hello!
               </h2>
 
               <div className="flex gap-2">
-                <div className="w-10 h-10 rounded-xl bg-[#FFF2E9] flex items-center justify-center">
+                {/* <div className="w-10 h-10 rounded-xl bg-[#FFF2E9] flex items-center justify-center">
   <i className="fa-regular fa-image text-[#F6761B]"></i>
-</div>
+</div> */}
 
 <div className="w-10 h-10 rounded-xl bg-[#FFF2E9] flex items-center justify-center">
   <i className="fa-regular fa-bell text-[#F6761B]"></i>
@@ -93,34 +92,10 @@ export default function Hero() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
 
-              <div className="absolute bottom-6 left-5">
-                <h3 className="text-white text-2xl font-semibold">
-                  Latika Rai, 20
-                </h3>
-                <p className="text-white/90">Bangalore</p>
-              </div>
+              
             </div>
 
-            <div className="flex justify-center gap-3 mt-5">
-  {[
-    { icon: "fa-rotate-left", style: "fa-solid" },
-    { icon: "fa-xmark", style: "fa-solid" },
-    { icon: "fa-star", style: "fa-solid", special: true },
-    { icon: "fa-heart", style: "fa-regular" },
-    { icon: "fa-comment-dots", style: "fa-regular" },
-  ].map((item, index) => (
-    <button
-      key={index}
-      className={`w-14 h-14 rounded-full shadow-lg transition hover:scale-110 flex items-center justify-center ${
-        item.special
-          ? "bg-[#F6761B] text-white"
-          : "bg-white text-[#F6761B]"
-      }`}
-    >
-      <i className={`${item.style} ${item.icon} text-lg`}></i>
-    </button>
-  ))}
-</div>
+            
 
             <div className="mt-6 bg-[#F6761B] rounded-full py-4 px-8 flex justify-between text-white text-2xl shadow-lg">
   <i className="fa-regular fa-house"></i>
