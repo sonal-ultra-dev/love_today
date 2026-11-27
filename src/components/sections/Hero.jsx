@@ -1,5 +1,5 @@
 import Button from "../ui/Button.jsx";
-import heroBg from "../../assets/indian.webp";
+import heroBg from "../../assets/photo.png";
 import heroBack from "../../assets/bg_hq.png";
 // import heroBg from "../../assets/background2.png";
 
@@ -90,7 +90,7 @@ export default function Hero() {
                 alt="Profile"
                 className="w-full h-[470px] object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+              <div className="absolute inset-0  via-transparent to-transparent" />
 
               
             </div>
